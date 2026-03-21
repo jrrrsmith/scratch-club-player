@@ -1,6 +1,6 @@
 # Scratch Club Player
 
-A native macOS music player built specifically for the [Scratch Club](https://scratchclub.com) audio subscription series — a collection of scratch music and beats albums organized by Season and Volume.
+A native macOS music player built specifically for the [Scratch Club] audio subscription series — a collection of scratch music and beats albums organized by Season and Volume.
 
 ## Features
 
