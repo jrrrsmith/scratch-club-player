@@ -1,0 +1,56 @@
+import SwiftUI
+
+@main
+struct ScratchClubApp: App {
+    @StateObject private var library = LibraryStore()
+    @StateObject private var player = AudioPlayer()
+    @StateObject private var metadata = MetadataStore()
+
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+                .environmentObject(library)
+                .environmentObject(player)
+                .environmentObject(metadata)
+        }
+        .windowStyle(.titleBar)
+        .windowToolbarStyle(.unified(showsTitle: true))
+        .defaultSize(width: 1050, height: 700)
+        .commands {
+            CommandGroup(after: .appInfo) {
+                Button("Choose Library Folder…") {
+                    library.chooseFolder()
+                }
+                .keyboardShortcut("o", modifiers: .command)
+
+                Button("Rescan Library") {
+                    library.rescan()
+                }
+                .keyboardShortcut("r", modifiers: .command)
+            }
+
+            CommandGroup(replacing: .newItem) {}
+
+            CommandGroup(after: .toolbar) {
+                Divider()
+                Button(player.isPlaying ? "Pause" : "Play") {
+                    player.togglePlayPause()
+                }
+                .keyboardShortcut(" ", modifiers: [])
+                .disabled(player.currentTrack == nil)
+
+                Button("Next Track") {
+                    player.nextTrack()
+                }
+                .keyboardShortcut(.rightArrow, modifiers: .command)
+                .disabled(player.currentTrack == nil)
+
+                Button("Previous Track") {
+                    player.previousTrack()
+                }
+                .keyboardShortcut(.leftArrow, modifiers: .command)
+                .disabled(player.currentTrack == nil)
+            }
+        }
+    }
+}
