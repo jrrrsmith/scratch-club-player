@@ -13,6 +13,7 @@ struct ScratchClubApp: App {
                 .environmentObject(player)
                 .environmentObject(metadata)
         }
+        #if os(macOS)
         .windowStyle(.titleBar)
         .windowToolbarStyle(.unified(showsTitle: true))
         .defaultSize(width: 1050, height: 700)
@@ -52,5 +53,6 @@ struct ScratchClubApp: App {
                 .disabled(player.currentTrack == nil)
             }
         }
+        #endif
     }
 }

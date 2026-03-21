@@ -10,40 +10,73 @@
 		048718A3976A3EB6CC2C452C /* FolderNameParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63CD88F10F78B8A95C1482E5 /* FolderNameParser.swift */; };
 		1798032562A7236D6790EB8F /* PlayerBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4380421EF5B02ACD5418F3A9 /* PlayerBarView.swift */; };
 		1B376661D4BCA6D75D5ECDE9 /* VolumeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA0C1F3051E569DCCCF44CB /* VolumeDetailView.swift */; };
+		1F43810819D4D6DB384633F7 /* Volume.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4B10CF785EAE76DCF73378 /* Volume.swift */; };
 		1FD65302CEF854348E985CCF /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85489A765086CE85EA987F74 /* Track.swift */; };
 		2270A99537EA8F47C49E0551 /* MetadataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DEEADE277F865D3EC8CB2B /* MetadataStore.swift */; };
+		262526518190D0E574D87A62 /* AlbumType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6163EBCE07F3028C1185B288 /* AlbumType.swift */; };
+		2C047F1C975D024522973136 /* AlbumSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37A3EAEA07D8E7301CCAAA4 /* AlbumSectionView.swift */; };
 		359F81C875115FB69E0B397E /* Season.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DDE03498EC57564B20668BE /* Season.swift */; };
+		4077EA0C1A93F87A6AC14990 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32A5B76E0D539E11E388240 /* AudioPlayer.swift */; };
+		48A7565BD3D66005BE669696 /* LibraryScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 014C1E7FD1E4B4332A8F7578 /* LibraryScanner.swift */; };
 		494E8D39F1AD036962E73ACF /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 681554C4005E4BCF1C9C4FA2 /* WelcomeView.swift */; };
+		5129C3AD73E3C1B5C60709FF /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85489A765086CE85EA987F74 /* Track.swift */; };
 		5C2740F2C21DBC3931BD9D5B /* LibraryScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 014C1E7FD1E4B4332A8F7578 /* LibraryScanner.swift */; };
+		5C9CC8E0145AECB22BBCBA90 /* MetadataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DEEADE277F865D3EC8CB2B /* MetadataStore.swift */; };
 		63111171C966D6E70723ED17 /* Volume.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4B10CF785EAE76DCF73378 /* Volume.swift */; };
 		687E88D4D6BBF838162ECF7A /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A169E6DB6975F86579FE5 /* SidebarView.swift */; };
+		6B676B6462CD0BAB0F5BC146 /* ScratchClubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */; };
+		6CF6224F69704F1E9A438604 /* AlbumType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6163EBCE07F3028C1185B288 /* AlbumType.swift */; };
+		6F8630539B6D7337B7EF41D0 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B2445A66EDB731900D74436 /* LibraryStore.swift */; };
+		70987F6ECC2969F83A67CE1C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EAEEB80E3CC687551AFD792D /* Assets.xcassets */; };
 		7717754D25AEA2AB935BDC14 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE3ACDE5AF20AD56D4C46030 /* ContentView.swift */; };
 		80E0D1A31905EA907C5CC874 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B2445A66EDB731900D74436 /* LibraryStore.swift */; };
 		8482183998B4939D31B6602F /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32A5B76E0D539E11E388240 /* AudioPlayer.swift */; };
+		888D4CD48350EEF332574569 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 681554C4005E4BCF1C9C4FA2 /* WelcomeView.swift */; };
 		89E41924DC41F70B43E3A527 /* CoverArtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106ABD92EA0B96002D87C028 /* CoverArtView.swift */; };
 		8A69011EC585A53B6014E4E7 /* AlbumSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37A3EAEA07D8E7301CCAAA4 /* AlbumSectionView.swift */; };
+		8FA0362831A3AC232D46293F /* ScratchClubIOS-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 251D3DD9C61BC9CA3C33AB2D /* ScratchClubIOS-Info.plist */; };
+		9F0827B880854740BB4F6A3D /* ConversionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10CBAE8655D092142E8B4D2 /* ConversionView.swift */; };
+		A4E8E056808388642ABB19F9 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A169E6DB6975F86579FE5 /* SidebarView.swift */; };
+		A7D46FE103EBB070D38E0BB7 /* Season.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DDE03498EC57564B20668BE /* Season.swift */; };
+		AC69FA3AE12FEB070E0EB72D /* ConversionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252879D5F94D56A849F3D99D /* ConversionManager.swift */; };
+		AC8803EFDF6487FE464D70EC /* ConversionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252879D5F94D56A849F3D99D /* ConversionManager.swift */; };
 		B0311341B4FEC1257AE21EF2 /* ScratchClubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */; };
+		B2B0A4130C5A3E8CD3FAC6E7 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 7AA6C4920DE0970403B0F1D4 /* Info.plist */; };
 		BCBAF696B2983BEF6D6C640D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EAEEB80E3CC687551AFD792D /* Assets.xcassets */; };
 		C0CBB8D5FDD0078D5B710646 /* TrackRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244E4224D0DF0C60252CBD73 /* TrackRowView.swift */; };
+		C90F895D8CF64039069CC1FF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE3ACDE5AF20AD56D4C46030 /* ContentView.swift */; };
+		CF5E6E0A32CDC58E28753878 /* CoverArtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106ABD92EA0B96002D87C028 /* CoverArtView.swift */; };
+		D8E3E40085492F81EBD44C01 /* PlayerBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4380421EF5B02ACD5418F3A9 /* PlayerBarView.swift */; };
 		E25AB9BB4F86DCF90600E632 /* Album.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0327DDA442698566449B9E2 /* Album.swift */; };
+		E51E9D1ECE94369BE3D32C4D /* ConversionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10CBAE8655D092142E8B4D2 /* ConversionView.swift */; };
+		E928240D729CB313BA8FC1C2 /* FolderNameParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63CD88F10F78B8A95C1482E5 /* FolderNameParser.swift */; };
+		F0F89C54EBF97A27B1EBB4DC /* TrackRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244E4224D0DF0C60252CBD73 /* TrackRowView.swift */; };
+		F1A81B8AB9EDF2A7A5A2E94B /* VolumeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA0C1F3051E569DCCCF44CB /* VolumeDetailView.swift */; };
+		F293707E2731C33AAF46020B /* Album.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0327DDA442698566449B9E2 /* Album.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		014C1E7FD1E4B4332A8F7578 /* LibraryScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryScanner.swift; sourceTree = "<group>"; };
 		106ABD92EA0B96002D87C028 /* CoverArtView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverArtView.swift; sourceTree = "<group>"; };
 		244E4224D0DF0C60252CBD73 /* TrackRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackRowView.swift; sourceTree = "<group>"; };
+		251D3DD9C61BC9CA3C33AB2D /* ScratchClubIOS-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "ScratchClubIOS-Info.plist"; sourceTree = "<group>"; };
+		252879D5F94D56A849F3D99D /* ConversionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionManager.swift; sourceTree = "<group>"; };
 		3DDE03498EC57564B20668BE /* Season.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Season.swift; sourceTree = "<group>"; };
 		4380421EF5B02ACD5418F3A9 /* PlayerBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerBarView.swift; sourceTree = "<group>"; };
 		502A169E6DB6975F86579FE5 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
 		6049D711993DAA9604BA75BB /* ScratchClub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScratchClub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6163EBCE07F3028C1185B288 /* AlbumType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumType.swift; sourceTree = "<group>"; };
 		63CD88F10F78B8A95C1482E5 /* FolderNameParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderNameParser.swift; sourceTree = "<group>"; };
 		681554C4005E4BCF1C9C4FA2 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
 		6B2445A66EDB731900D74436 /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
 		7AA6C4920DE0970403B0F1D4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		7E4B10CF785EAE76DCF73378 /* Volume.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Volume.swift; sourceTree = "<group>"; };
 		85489A765086CE85EA987F74 /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
+		9810C83514892DF4C30635D2 /* ScratchClubIOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScratchClubIOS.entitlements; sourceTree = "<group>"; };
 		ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchClubApp.swift; sourceTree = "<group>"; };
+		B986010611228B1DFA814EE0 /* ScratchClub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScratchClub.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C1DEEADE277F865D3EC8CB2B /* MetadataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetadataStore.swift; sourceTree = "<group>"; };
+		D10CBAE8655D092142E8B4D2 /* ConversionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionView.swift; sourceTree = "<group>"; };
 		D32A5B76E0D539E11E388240 /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
 		D37A3EAEA07D8E7301CCAAA4 /* AlbumSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumSectionView.swift; sourceTree = "<group>"; };
 		E07740AC5D82D90CDCCBC37F /* ScratchClub.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScratchClub.entitlements; sourceTree = "<group>"; };
@@ -62,6 +95,9 @@
 				7AA6C4920DE0970403B0F1D4 /* Info.plist */,
 				E07740AC5D82D90CDCCBC37F /* ScratchClub.entitlements */,
 				ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */,
+				251D3DD9C61BC9CA3C33AB2D /* ScratchClubIOS-Info.plist */,
+				9810C83514892DF4C30635D2 /* ScratchClubIOS.entitlements */,
+				90692682F811AAD3D5B206A2 /* Conversion */,
 				B0136477A8DE139A776AF8B1 /* Models */,
 				B98F930B452B73439AC188A9 /* Persistence */,
 				AC11D62F0AE2D018B81EE3C5 /* Player */,
@@ -78,6 +114,15 @@
 				014C1E7FD1E4B4332A8F7578 /* LibraryScanner.swift */,
 			);
 			path = Scanner;
+			sourceTree = "<group>";
+		};
+		90692682F811AAD3D5B206A2 /* Conversion */ = {
+			isa = PBXGroup;
+			children = (
+				252879D5F94D56A849F3D99D /* ConversionManager.swift */,
+				D10CBAE8655D092142E8B4D2 /* ConversionView.swift */,
+			);
+			path = Conversion;
 			sourceTree = "<group>";
 		};
 		AA8D63E2B2CF3C28114513B8 /* Views */ = {
@@ -106,6 +151,7 @@
 			isa = PBXGroup;
 			children = (
 				F0327DDA442698566449B9E2 /* Album.swift */,
+				6163EBCE07F3028C1185B288 /* AlbumType.swift */,
 				3DDE03498EC57564B20668BE /* Season.swift */,
 				85489A765086CE85EA987F74 /* Track.swift */,
 				7E4B10CF785EAE76DCF73378 /* Volume.swift */,
@@ -134,6 +180,7 @@
 			isa = PBXGroup;
 			children = (
 				6049D711993DAA9604BA75BB /* ScratchClub.app */,
+				B986010611228B1DFA814EE0 /* ScratchClub.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -141,6 +188,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		5B9F62E08EEB9B6F3943FC46 /* ScratchClubIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 387DB511A5FBE75C8AABBA89 /* Build configuration list for PBXNativeTarget "ScratchClubIOS" */;
+			buildPhases = (
+				F2B54C80A36C1EC3B25A5741 /* Sources */,
+				87B91AA226C074028B0985DD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScratchClubIOS;
+			packageProductDependencies = (
+			);
+			productName = ScratchClubIOS;
+			productReference = B986010611228B1DFA814EE0 /* ScratchClub.app */;
+			productType = "com.apple.product-type.application";
+		};
 		DDFA72AF99F85BFFBD7928AC /* ScratchClub */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = BF7BF38491FAAB9B09769DF3 /* Build configuration list for PBXNativeTarget "ScratchClub" */;
@@ -166,8 +231,11 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1620;
 				TargetAttributes = {
+					5B9F62E08EEB9B6F3943FC46 = {
+						ProvisioningStyle = Automatic;
+					};
 					DDFA72AF99F85BFFBD7928AC = {
 						ProvisioningStyle = Automatic;
 					};
@@ -188,16 +256,27 @@
 			projectRoot = "";
 			targets = (
 				DDFA72AF99F85BFFBD7928AC /* ScratchClub */,
+				5B9F62E08EEB9B6F3943FC46 /* ScratchClubIOS */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		87B91AA226C074028B0985DD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70987F6ECC2969F83A67CE1C /* Assets.xcassets in Resources */,
+				B2B0A4130C5A3E8CD3FAC6E7 /* Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F9C7D0DBF10621A6749CB7F0 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				BCBAF696B2983BEF6D6C640D /* Assets.xcassets in Resources */,
+				8FA0362831A3AC232D46293F /* ScratchClubIOS-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -210,8 +289,11 @@
 			files = (
 				E25AB9BB4F86DCF90600E632 /* Album.swift in Sources */,
 				8A69011EC585A53B6014E4E7 /* AlbumSectionView.swift in Sources */,
+				6CF6224F69704F1E9A438604 /* AlbumType.swift in Sources */,
 				8482183998B4939D31B6602F /* AudioPlayer.swift in Sources */,
 				7717754D25AEA2AB935BDC14 /* ContentView.swift in Sources */,
+				AC8803EFDF6487FE464D70EC /* ConversionManager.swift in Sources */,
+				E51E9D1ECE94369BE3D32C4D /* ConversionView.swift in Sources */,
 				89E41924DC41F70B43E3A527 /* CoverArtView.swift in Sources */,
 				048718A3976A3EB6CC2C452C /* FolderNameParser.swift in Sources */,
 				5C2740F2C21DBC3931BD9D5B /* LibraryScanner.swift in Sources */,
@@ -226,6 +308,34 @@
 				63111171C966D6E70723ED17 /* Volume.swift in Sources */,
 				1B376661D4BCA6D75D5ECDE9 /* VolumeDetailView.swift in Sources */,
 				494E8D39F1AD036962E73ACF /* WelcomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2B54C80A36C1EC3B25A5741 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F293707E2731C33AAF46020B /* Album.swift in Sources */,
+				2C047F1C975D024522973136 /* AlbumSectionView.swift in Sources */,
+				262526518190D0E574D87A62 /* AlbumType.swift in Sources */,
+				4077EA0C1A93F87A6AC14990 /* AudioPlayer.swift in Sources */,
+				C90F895D8CF64039069CC1FF /* ContentView.swift in Sources */,
+				AC69FA3AE12FEB070E0EB72D /* ConversionManager.swift in Sources */,
+				9F0827B880854740BB4F6A3D /* ConversionView.swift in Sources */,
+				CF5E6E0A32CDC58E28753878 /* CoverArtView.swift in Sources */,
+				E928240D729CB313BA8FC1C2 /* FolderNameParser.swift in Sources */,
+				48A7565BD3D66005BE669696 /* LibraryScanner.swift in Sources */,
+				6F8630539B6D7337B7EF41D0 /* LibraryStore.swift in Sources */,
+				5C9CC8E0145AECB22BBCBA90 /* MetadataStore.swift in Sources */,
+				D8E3E40085492F81EBD44C01 /* PlayerBarView.swift in Sources */,
+				6B676B6462CD0BAB0F5BC146 /* ScratchClubApp.swift in Sources */,
+				A7D46FE103EBB070D38E0BB7 /* Season.swift in Sources */,
+				A4E8E056808388642ABB19F9 /* SidebarView.swift in Sources */,
+				5129C3AD73E3C1B5C60709FF /* Track.swift in Sources */,
+				F0F89C54EBF97A27B1EBB4DC /* TrackRowView.swift in Sources */,
+				1F43810819D4D6DB384633F7 /* Volume.swift in Sources */,
+				F1A81B8AB9EDF2A7A5A2E94B /* VolumeDetailView.swift in Sources */,
+				888D4CD48350EEF332574569 /* WelcomeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -266,9 +376,11 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -283,12 +395,12 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -329,9 +441,11 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -340,14 +454,60 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = macosx;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		69BA2AA33C0BEA49563D90F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ScratchClub/ScratchClubIOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 89G2L48KSP;
+				INFOPLIST_FILE = "ScratchClub/ScratchClubIOS-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scratchclub.ios;
+				PRODUCT_NAME = ScratchClub;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A6144FDFAB412CABC5ACB9D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ScratchClub/ScratchClubIOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 89G2L48KSP;
+				INFOPLIST_FILE = "ScratchClub/ScratchClubIOS-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scratchclub.ios;
+				PRODUCT_NAME = ScratchClub;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -356,8 +516,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = ScratchClub/ScratchClub.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = 89G2L48KSP;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = ScratchClub/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -376,8 +539,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = ScratchClub/ScratchClub.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = 89G2L48KSP;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = ScratchClub/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -394,6 +560,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		387DB511A5FBE75C8AABBA89 /* Build configuration list for PBXNativeTarget "ScratchClubIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69BA2AA33C0BEA49563D90F6 /* Debug */,
+				A6144FDFAB412CABC5ACB9D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		8D4F9EA88269F5C246F7C3D8 /* Build configuration list for PBXProject "ScratchClub" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

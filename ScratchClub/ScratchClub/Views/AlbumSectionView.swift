@@ -1,12 +1,21 @@
 import SwiftUI
+
+#if os(macOS)
 import UniformTypeIdentifiers
+#else
+import PhotosUI
+#endif
 
 struct AlbumSectionView: View {
     @ObservedObject var album: Album
     let volume: Volume
     @EnvironmentObject var player: AudioPlayer
 
+    #if os(macOS)
     @State private var isDropTargeted = false
+    #else
+    @State private var selectedPhotoItem: PhotosPickerItem?
+    #endif
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
@@ -23,14 +32,7 @@ struct AlbumSectionView: View {
 
     private var albumHeader: some View {
         HStack(spacing: 16) {
-            CoverArtView(album: album)
-                .frame(width: 100, height: 100)
-                .overlay(
-                    RoundedRectangle(cornerRadius: 8)
-                        .stroke(isDropTargeted ? Color.accentColor : Color.clear, lineWidth: 2)
-                )
-                .onDrop(of: [.image], isTargeted: $isDropTargeted, perform: handleDrop)
-                .help("Drag an image here to set cover art")
+            coverArtSection
 
             VStack(alignment: .leading, spacing: 6) {
                 Text(album.type.displayName)
@@ -52,6 +54,34 @@ struct AlbumSectionView: View {
             Spacer()
         }
         .padding(16)
+    }
+
+    @ViewBuilder
+    private var coverArtSection: some View {
+        #if os(macOS)
+        CoverArtView(album: album)
+            .frame(width: 100, height: 100)
+            .overlay(
+                RoundedRectangle(cornerRadius: 8)
+                    .stroke(isDropTargeted ? Color.accentColor : Color.clear, lineWidth: 2)
+            )
+            .onDrop(of: [.image], isTargeted: $isDropTargeted, perform: handleDrop)
+            .help("Drag an image here to set cover art")
+        #else
+        PhotosPicker(selection: $selectedPhotoItem, matching: .images) {
+            CoverArtView(album: album)
+                .frame(width: 100, height: 100)
+        }
+        .onChange(of: selectedPhotoItem) { _, item in
+            guard let item else { return }
+            Task {
+                if let data = try? await item.loadTransferable(type: Data.self),
+                   let image = UIImage(data: data) {
+                    album.saveCoverArt(image)
+                }
+            }
+        }
+        #endif
     }
 
     // MARK: - Track List
@@ -78,6 +108,7 @@ struct AlbumSectionView: View {
         player.play(track: first, in: album)
     }
 
+    #if os(macOS)
     private func handleDrop(providers: [NSItemProvider]) -> Bool {
         guard let provider = providers.first else { return false }
         provider.loadObject(ofClass: NSImage.self) { object, _ in
@@ -87,4 +118,5 @@ struct AlbumSectionView: View {
         }
         return true
     }
+    #endif
 }

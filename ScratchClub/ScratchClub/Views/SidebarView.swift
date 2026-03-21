@@ -39,6 +39,15 @@ struct SidebarView: View {
                 }
                 .help("Rescan Library")
             }
+            #if os(macOS)
+            ToolbarItem {
+                Button(action: { library.showConversionPanel = true }) {
+                    Image(systemName: "waveform.badge.magnifyingglass")
+                }
+                .help("Convert WAV files to Apple Lossless")
+                .disabled(library.rootURL == nil)
+            }
+            #endif
         }
     }
 }

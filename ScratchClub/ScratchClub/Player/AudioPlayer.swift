@@ -1,5 +1,8 @@
 import AVFoundation
 import Foundation
+#if os(iOS)
+import AVFAudio
+#endif
 
 class AudioPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
 
@@ -94,6 +97,11 @@ class AudioPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
         guard queueIndex < queue.count else { return }
         let track = queue[queueIndex]
         currentTrack = track
+
+        #if os(iOS)
+        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .default)
+        try? AVAudioSession.sharedInstance().setActive(true)
+        #endif
 
         do {
             player = try AVAudioPlayer(contentsOf: track.url)

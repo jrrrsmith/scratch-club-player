@@ -42,7 +42,9 @@ struct TrackRowView: View {
                     .textFieldStyle(.plain)
                     .focused($fieldFocused)
                     .onSubmit { commitRename() }
+                    #if os(macOS)
                     .onExitCommand { isRenaming = false }
+                    #endif
             } else {
                 Text(displayName)
                     .fontWeight(isPlaying ? .semibold : .regular)
@@ -81,7 +83,9 @@ struct TrackRowView: View {
             guard !isRenaming else { return }
             onPlay()
         }
+        #if os(macOS)
         .onHover { isHovered = $0 }
+        #endif
         .contextMenu {
             Button("Rename Track") {
                 editName = displayName

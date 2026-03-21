@@ -32,6 +32,22 @@ struct ContentView: View {
             }
         }
         .animation(.easeInOut(duration: 0.25), value: player.currentTrack != nil)
+        #if os(macOS)
         .frame(minWidth: 860, minHeight: 520)
+        .sheet(isPresented: $library.showConversionPanel) {
+            ConversionView()
+                .environmentObject(library)
+        }
+        #endif
+        #if os(iOS)
+        .fileImporter(
+            isPresented: $library.showFolderPicker,
+            allowedContentTypes: [.folder],
+            allowsMultipleSelection: false
+        ) { result in
+            guard case .success(let urls) = result, let url = urls.first else { return }
+            library.handlePickedFolder(url)
+        }
+        #endif
     }
 }
