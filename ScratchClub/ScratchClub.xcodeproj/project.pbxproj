@@ -34,14 +34,12 @@
 		888D4CD48350EEF332574569 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 681554C4005E4BCF1C9C4FA2 /* WelcomeView.swift */; };
 		89E41924DC41F70B43E3A527 /* CoverArtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106ABD92EA0B96002D87C028 /* CoverArtView.swift */; };
 		8A69011EC585A53B6014E4E7 /* AlbumSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37A3EAEA07D8E7301CCAAA4 /* AlbumSectionView.swift */; };
-		8FA0362831A3AC232D46293F /* ScratchClubIOS-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 251D3DD9C61BC9CA3C33AB2D /* ScratchClubIOS-Info.plist */; };
 		9F0827B880854740BB4F6A3D /* ConversionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10CBAE8655D092142E8B4D2 /* ConversionView.swift */; };
 		A4E8E056808388642ABB19F9 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A169E6DB6975F86579FE5 /* SidebarView.swift */; };
 		A7D46FE103EBB070D38E0BB7 /* Season.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DDE03498EC57564B20668BE /* Season.swift */; };
 		AC69FA3AE12FEB070E0EB72D /* ConversionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252879D5F94D56A849F3D99D /* ConversionManager.swift */; };
 		AC8803EFDF6487FE464D70EC /* ConversionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252879D5F94D56A849F3D99D /* ConversionManager.swift */; };
 		B0311341B4FEC1257AE21EF2 /* ScratchClubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */; };
-		B2B0A4130C5A3E8CD3FAC6E7 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 7AA6C4920DE0970403B0F1D4 /* Info.plist */; };
 		BCBAF696B2983BEF6D6C640D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EAEEB80E3CC687551AFD792D /* Assets.xcassets */; };
 		C0CBB8D5FDD0078D5B710646 /* TrackRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244E4224D0DF0C60252CBD73 /* TrackRowView.swift */; };
 		C90F895D8CF64039069CC1FF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE3ACDE5AF20AD56D4C46030 /* ContentView.swift */; };
@@ -231,7 +229,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1620;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					5B9F62E08EEB9B6F3943FC46 = {
 						ProvisioningStyle = Automatic;
@@ -267,7 +265,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				70987F6ECC2969F83A67CE1C /* Assets.xcassets in Resources */,
-				B2B0A4130C5A3E8CD3FAC6E7 /* Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -276,7 +273,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				BCBAF696B2983BEF6D6C640D /* Assets.xcassets in Resources */,
-				8FA0362831A3AC232D46293F /* ScratchClubIOS-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -376,11 +372,9 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -441,11 +435,9 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -516,11 +508,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = ScratchClub/ScratchClub.entitlements;
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = 89G2L48KSP;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = ScratchClub/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -539,11 +528,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = ScratchClub/ScratchClub.entitlements;
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = 89G2L48KSP;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = ScratchClub/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (

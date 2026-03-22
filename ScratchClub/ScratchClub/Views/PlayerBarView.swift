@@ -8,6 +8,16 @@ struct PlayerBarView: View {
         VStack(spacing: 0) {
             Divider()
 
+            #if os(iOS)
+            VStack(spacing: 6) {
+                nowPlayingInfo
+                    .frame(maxWidth: .infinity, alignment: .leading)
+
+                controls
+            }
+            .padding(.horizontal)
+            .padding(.vertical, 10)
+            #else
             HStack(spacing: 0) {
                 nowPlayingInfo
                     .frame(minWidth: 180, maxWidth: 220, alignment: .leading)
@@ -24,6 +34,7 @@ struct PlayerBarView: View {
                     .padding(.trailing, 16)
             }
             .padding(.vertical, 10)
+            #endif
         }
         .background(.bar)
     }

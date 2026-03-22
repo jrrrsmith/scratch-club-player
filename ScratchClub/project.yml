@@ -12,6 +12,9 @@ targets:
     platform: macOS
     sources:
       - path: ScratchClub
+        excludes:
+          - ScratchClubIOS-Info.plist
+          - ScratchClubIOS.entitlements
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.scratchclub.app
@@ -28,6 +31,9 @@ targets:
     platform: iOS
     sources:
       - path: ScratchClub
+        excludes:
+          - Info.plist
+          - ScratchClub.entitlements
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.scratchclub.ios
