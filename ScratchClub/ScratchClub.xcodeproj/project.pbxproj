@@ -34,12 +34,14 @@
 		888D4CD48350EEF332574569 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 681554C4005E4BCF1C9C4FA2 /* WelcomeView.swift */; };
 		89E41924DC41F70B43E3A527 /* CoverArtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106ABD92EA0B96002D87C028 /* CoverArtView.swift */; };
 		8A69011EC585A53B6014E4E7 /* AlbumSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37A3EAEA07D8E7301CCAAA4 /* AlbumSectionView.swift */; };
+		9726936151D894725DCD2053 /* CoverGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DE0F2EED173597D8F7238F8 /* CoverGenerator.swift */; };
 		9F0827B880854740BB4F6A3D /* ConversionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10CBAE8655D092142E8B4D2 /* ConversionView.swift */; };
 		A4E8E056808388642ABB19F9 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A169E6DB6975F86579FE5 /* SidebarView.swift */; };
 		A7D46FE103EBB070D38E0BB7 /* Season.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DDE03498EC57564B20668BE /* Season.swift */; };
 		AC69FA3AE12FEB070E0EB72D /* ConversionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252879D5F94D56A849F3D99D /* ConversionManager.swift */; };
 		AC8803EFDF6487FE464D70EC /* ConversionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252879D5F94D56A849F3D99D /* ConversionManager.swift */; };
 		B0311341B4FEC1257AE21EF2 /* ScratchClubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */; };
+		B79CE9C587D8ADD69650AA23 /* CoverGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DE0F2EED173597D8F7238F8 /* CoverGenerator.swift */; };
 		BCBAF696B2983BEF6D6C640D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EAEEB80E3CC687551AFD792D /* Assets.xcassets */; };
 		C0CBB8D5FDD0078D5B710646 /* TrackRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244E4224D0DF0C60252CBD73 /* TrackRowView.swift */; };
 		C90F895D8CF64039069CC1FF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE3ACDE5AF20AD56D4C46030 /* ContentView.swift */; };
@@ -55,6 +57,7 @@
 
 /* Begin PBXFileReference section */
 		014C1E7FD1E4B4332A8F7578 /* LibraryScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryScanner.swift; sourceTree = "<group>"; };
+		0DE0F2EED173597D8F7238F8 /* CoverGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverGenerator.swift; sourceTree = "<group>"; };
 		106ABD92EA0B96002D87C028 /* CoverArtView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverArtView.swift; sourceTree = "<group>"; };
 		244E4224D0DF0C60252CBD73 /* TrackRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackRowView.swift; sourceTree = "<group>"; };
 		251D3DD9C61BC9CA3C33AB2D /* ScratchClubIOS-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "ScratchClubIOS-Info.plist"; sourceTree = "<group>"; };
@@ -119,6 +122,7 @@
 			children = (
 				252879D5F94D56A849F3D99D /* ConversionManager.swift */,
 				D10CBAE8655D092142E8B4D2 /* ConversionView.swift */,
+				0DE0F2EED173597D8F7238F8 /* CoverGenerator.swift */,
 			);
 			path = Conversion;
 			sourceTree = "<group>";
@@ -291,6 +295,7 @@
 				AC8803EFDF6487FE464D70EC /* ConversionManager.swift in Sources */,
 				E51E9D1ECE94369BE3D32C4D /* ConversionView.swift in Sources */,
 				89E41924DC41F70B43E3A527 /* CoverArtView.swift in Sources */,
+				9726936151D894725DCD2053 /* CoverGenerator.swift in Sources */,
 				048718A3976A3EB6CC2C452C /* FolderNameParser.swift in Sources */,
 				5C2740F2C21DBC3931BD9D5B /* LibraryScanner.swift in Sources */,
 				80E0D1A31905EA907C5CC874 /* LibraryStore.swift in Sources */,
@@ -319,6 +324,7 @@
 				AC69FA3AE12FEB070E0EB72D /* ConversionManager.swift in Sources */,
 				9F0827B880854740BB4F6A3D /* ConversionView.swift in Sources */,
 				CF5E6E0A32CDC58E28753878 /* CoverArtView.swift in Sources */,
+				B79CE9C587D8ADD69650AA23 /* CoverGenerator.swift in Sources */,
 				E928240D729CB313BA8FC1C2 /* FolderNameParser.swift in Sources */,
 				48A7565BD3D66005BE669696 /* LibraryScanner.swift in Sources */,
 				6F8630539B6D7337B7EF41D0 /* LibraryStore.swift in Sources */,

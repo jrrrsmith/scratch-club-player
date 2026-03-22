@@ -4,6 +4,10 @@ struct SidebarView: View {
     @EnvironmentObject var library: LibraryStore
     @Binding var selectedVolume: Volume?
 
+    #if os(iOS)
+    @StateObject private var coverGenerator = CoverGenerator()
+    #endif
+
     var body: some View {
         List(selection: $selectedVolume) {
             if library.isLoading {
@@ -48,6 +52,22 @@ struct SidebarView: View {
                 .disabled(library.rootURL == nil)
             }
             #endif
+            #if os(iOS)
+            ToolbarItem {
+                if coverGenerator.isGenerating {
+                    ProgressView(value: coverGenerator.progress)
+                        .frame(width: 60)
+                } else {
+                    Button(action: {
+                        let volumes = library.seasons.flatMap { $0.volumes }
+                        Task { await coverGenerator.generate(for: volumes) }
+                    }) {
+                        Image(systemName: "photo.badge.plus")
+                    }
+                    .disabled(library.seasons.isEmpty)
+                }
+            }
+            #endif
         }
     }
 }
@@ -55,7 +75,22 @@ struct SidebarView: View {
 struct VolumeRow: View {
     let volume: Volume
 
+    private var coverAlbum: Album? {
+        volume.musicAlbum ?? volume.beatsAlbum
+    }
+
     var body: some View {
-        Label(volume.displayName, systemImage: "record.circle")
+        HStack(spacing: 10) {
+            if let album = coverAlbum {
+                CoverArtView(album: album)
+                    .frame(width: 40, height: 40)
+                    .cornerRadius(6)
+            } else {
+                Image(systemName: "record.circle")
+                    .frame(width: 40, height: 40)
+                    .foregroundStyle(.secondary)
+            }
+            Text(volume.displayName)
+        }
     }
 }
