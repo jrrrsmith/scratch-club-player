@@ -12,8 +12,10 @@
 		1B376661D4BCA6D75D5ECDE9 /* VolumeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA0C1F3051E569DCCCF44CB /* VolumeDetailView.swift */; };
 		1F43810819D4D6DB384633F7 /* Volume.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4B10CF785EAE76DCF73378 /* Volume.swift */; };
 		1FD65302CEF854348E985CCF /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85489A765086CE85EA987F74 /* Track.swift */; };
+		1FDAAE28BCB2FFFC5C4EB173 /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D646C74B1965BBC57601E9E3 /* CarPlaySceneDelegate.swift */; };
 		2270A99537EA8F47C49E0551 /* MetadataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DEEADE277F865D3EC8CB2B /* MetadataStore.swift */; };
 		262526518190D0E574D87A62 /* AlbumType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6163EBCE07F3028C1185B288 /* AlbumType.swift */; };
+		2AF52078D8D4894EC62E3A50 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F8784ECB993F7D32F006CC /* AppEnvironment.swift */; };
 		2C047F1C975D024522973136 /* AlbumSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37A3EAEA07D8E7301CCAAA4 /* AlbumSectionView.swift */; };
 		359F81C875115FB69E0B397E /* Season.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DDE03498EC57564B20668BE /* Season.swift */; };
 		4077EA0C1A93F87A6AC14990 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32A5B76E0D539E11E388240 /* AudioPlayer.swift */; };
@@ -27,6 +29,7 @@
 		6B676B6462CD0BAB0F5BC146 /* ScratchClubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */; };
 		6CF6224F69704F1E9A438604 /* AlbumType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6163EBCE07F3028C1185B288 /* AlbumType.swift */; };
 		6F8630539B6D7337B7EF41D0 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B2445A66EDB731900D74436 /* LibraryStore.swift */; };
+		6FA5BFFE046348321C5F6D2E /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F8784ECB993F7D32F006CC /* AppEnvironment.swift */; };
 		70987F6ECC2969F83A67CE1C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EAEEB80E3CC687551AFD792D /* Assets.xcassets */; };
 		7717754D25AEA2AB935BDC14 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE3ACDE5AF20AD56D4C46030 /* ContentView.swift */; };
 		80E0D1A31905EA907C5CC874 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B2445A66EDB731900D74436 /* LibraryStore.swift */; };
@@ -35,11 +38,13 @@
 		89E41924DC41F70B43E3A527 /* CoverArtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106ABD92EA0B96002D87C028 /* CoverArtView.swift */; };
 		8A69011EC585A53B6014E4E7 /* AlbumSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37A3EAEA07D8E7301CCAAA4 /* AlbumSectionView.swift */; };
 		9726936151D894725DCD2053 /* CoverGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DE0F2EED173597D8F7238F8 /* CoverGenerator.swift */; };
+		9B8B5888D6D5657FA2F38C67 /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D646C74B1965BBC57601E9E3 /* CarPlaySceneDelegate.swift */; };
 		9F0827B880854740BB4F6A3D /* ConversionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10CBAE8655D092142E8B4D2 /* ConversionView.swift */; };
 		A4E8E056808388642ABB19F9 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A169E6DB6975F86579FE5 /* SidebarView.swift */; };
 		A7D46FE103EBB070D38E0BB7 /* Season.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DDE03498EC57564B20668BE /* Season.swift */; };
 		AC69FA3AE12FEB070E0EB72D /* ConversionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252879D5F94D56A849F3D99D /* ConversionManager.swift */; };
 		AC8803EFDF6487FE464D70EC /* ConversionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252879D5F94D56A849F3D99D /* ConversionManager.swift */; };
+		AD01242A379E5597643695C6 /* CarPlay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7263C25146F684953E3059E5 /* CarPlay.framework */; };
 		B0311341B4FEC1257AE21EF2 /* ScratchClubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */; };
 		B79CE9C587D8ADD69650AA23 /* CoverGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DE0F2EED173597D8F7238F8 /* CoverGenerator.swift */; };
 		BCBAF696B2983BEF6D6C640D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EAEEB80E3CC687551AFD792D /* Assets.xcassets */; };
@@ -70,22 +75,36 @@
 		63CD88F10F78B8A95C1482E5 /* FolderNameParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderNameParser.swift; sourceTree = "<group>"; };
 		681554C4005E4BCF1C9C4FA2 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
 		6B2445A66EDB731900D74436 /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		7263C25146F684953E3059E5 /* CarPlay.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CarPlay.framework; path = System/Library/Frameworks/CarPlay.framework; sourceTree = SDKROOT; };
 		7AA6C4920DE0970403B0F1D4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		7E4B10CF785EAE76DCF73378 /* Volume.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Volume.swift; sourceTree = "<group>"; };
 		85489A765086CE85EA987F74 /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
 		9810C83514892DF4C30635D2 /* ScratchClubIOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScratchClubIOS.entitlements; sourceTree = "<group>"; };
 		ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchClubApp.swift; sourceTree = "<group>"; };
-		B986010611228B1DFA814EE0 /* ScratchClub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScratchClub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B986010611228B1DFA814EE0 /* ScratchClubIOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ScratchClubIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0F8784ECB993F7D32F006CC /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
 		C1DEEADE277F865D3EC8CB2B /* MetadataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetadataStore.swift; sourceTree = "<group>"; };
 		D10CBAE8655D092142E8B4D2 /* ConversionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionView.swift; sourceTree = "<group>"; };
 		D32A5B76E0D539E11E388240 /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
 		D37A3EAEA07D8E7301CCAAA4 /* AlbumSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumSectionView.swift; sourceTree = "<group>"; };
+		D646C74B1965BBC57601E9E3 /* CarPlaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlaySceneDelegate.swift; sourceTree = "<group>"; };
 		E07740AC5D82D90CDCCBC37F /* ScratchClub.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScratchClub.entitlements; sourceTree = "<group>"; };
 		EAEEB80E3CC687551AFD792D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		EE3ACDE5AF20AD56D4C46030 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		F0327DDA442698566449B9E2 /* Album.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Album.swift; sourceTree = "<group>"; };
 		FAA0C1F3051E569DCCCF44CB /* VolumeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumeDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		093BAAD833BA13D21CB63235 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD01242A379E5597643695C6 /* CarPlay.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		470347A848BECE3C6593C8E9 /* ScratchClub */ = {
@@ -98,6 +117,7 @@
 				ADDB493D35936D6BF4A882B0 /* ScratchClubApp.swift */,
 				251D3DD9C61BC9CA3C33AB2D /* ScratchClubIOS-Info.plist */,
 				9810C83514892DF4C30635D2 /* ScratchClubIOS.entitlements */,
+				6E70906353A60D87DC095308 /* CarPlay */,
 				90692682F811AAD3D5B206A2 /* Conversion */,
 				B0136477A8DE139A776AF8B1 /* Models */,
 				B98F930B452B73439AC188A9 /* Persistence */,
@@ -108,6 +128,15 @@
 			path = ScratchClub;
 			sourceTree = "<group>";
 		};
+		6E70906353A60D87DC095308 /* CarPlay */ = {
+			isa = PBXGroup;
+			children = (
+				C0F8784ECB993F7D32F006CC /* AppEnvironment.swift */,
+				D646C74B1965BBC57601E9E3 /* CarPlaySceneDelegate.swift */,
+			);
+			path = CarPlay;
+			sourceTree = "<group>";
+		};
 		81BB39852300893B80B78D9A /* Scanner */ = {
 			isa = PBXGroup;
 			children = (
@@ -115,6 +144,14 @@
 				014C1E7FD1E4B4332A8F7578 /* LibraryScanner.swift */,
 			);
 			path = Scanner;
+			sourceTree = "<group>";
+		};
+		849266C40D6CB37CEBC5A963 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7263C25146F684953E3059E5 /* CarPlay.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		90692682F811AAD3D5B206A2 /* Conversion */ = {
@@ -174,6 +211,7 @@
 			isa = PBXGroup;
 			children = (
 				470347A848BECE3C6593C8E9 /* ScratchClub */,
+				849266C40D6CB37CEBC5A963 /* Frameworks */,
 				E0E33845DB479806651C1C07 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -182,7 +220,7 @@
 			isa = PBXGroup;
 			children = (
 				6049D711993DAA9604BA75BB /* ScratchClub.app */,
-				B986010611228B1DFA814EE0 /* ScratchClub.app */,
+				B986010611228B1DFA814EE0 /* ScratchClubIOS.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -196,6 +234,7 @@
 			buildPhases = (
 				F2B54C80A36C1EC3B25A5741 /* Sources */,
 				87B91AA226C074028B0985DD /* Resources */,
+				093BAAD833BA13D21CB63235 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -205,7 +244,7 @@
 			packageProductDependencies = (
 			);
 			productName = ScratchClubIOS;
-			productReference = B986010611228B1DFA814EE0 /* ScratchClub.app */;
+			productReference = B986010611228B1DFA814EE0 /* ScratchClubIOS.app */;
 			productType = "com.apple.product-type.application";
 		};
 		DDFA72AF99F85BFFBD7928AC /* ScratchClub */ = {
@@ -290,7 +329,9 @@
 				E25AB9BB4F86DCF90600E632 /* Album.swift in Sources */,
 				8A69011EC585A53B6014E4E7 /* AlbumSectionView.swift in Sources */,
 				6CF6224F69704F1E9A438604 /* AlbumType.swift in Sources */,
+				6FA5BFFE046348321C5F6D2E /* AppEnvironment.swift in Sources */,
 				8482183998B4939D31B6602F /* AudioPlayer.swift in Sources */,
+				9B8B5888D6D5657FA2F38C67 /* CarPlaySceneDelegate.swift in Sources */,
 				7717754D25AEA2AB935BDC14 /* ContentView.swift in Sources */,
 				AC8803EFDF6487FE464D70EC /* ConversionManager.swift in Sources */,
 				E51E9D1ECE94369BE3D32C4D /* ConversionView.swift in Sources */,
@@ -319,7 +360,9 @@
 				F293707E2731C33AAF46020B /* Album.swift in Sources */,
 				2C047F1C975D024522973136 /* AlbumSectionView.swift in Sources */,
 				262526518190D0E574D87A62 /* AlbumType.swift in Sources */,
+				2AF52078D8D4894EC62E3A50 /* AppEnvironment.swift in Sources */,
 				4077EA0C1A93F87A6AC14990 /* AudioPlayer.swift in Sources */,
+				1FDAAE28BCB2FFFC5C4EB173 /* CarPlaySceneDelegate.swift in Sources */,
 				C90F895D8CF64039069CC1FF /* ContentView.swift in Sources */,
 				AC69FA3AE12FEB070E0EB72D /* ConversionManager.swift in Sources */,
 				9F0827B880854740BB4F6A3D /* ConversionView.swift in Sources */,
@@ -470,7 +513,6 @@
 				CODE_SIGN_ENTITLEMENTS = ScratchClub/ScratchClubIOS.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 89G2L48KSP;
 				INFOPLIST_FILE = "ScratchClub/ScratchClubIOS-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -493,7 +535,6 @@
 				CODE_SIGN_ENTITLEMENTS = ScratchClub/ScratchClubIOS.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 89G2L48KSP;
 				INFOPLIST_FILE = "ScratchClub/ScratchClubIOS-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (

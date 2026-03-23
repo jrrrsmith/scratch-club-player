@@ -34,6 +34,8 @@ targets:
         excludes:
           - Info.plist
           - ScratchClub.entitlements
+    dependencies:
+      - sdk: CarPlay.framework
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.scratchclub.ios
