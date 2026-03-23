@@ -4,6 +4,7 @@ options:
   bundleIdPrefix: com.scratchclub
   deploymentTarget:
     macOS: "14.0"
+    iOS: "17.0"
 
 targets:
   ScratchClub:
@@ -11,6 +12,9 @@ targets:
     platform: macOS
     sources:
       - path: ScratchClub
+        excludes:
+          - ScratchClubIOS-Info.plist
+          - ScratchClubIOS.entitlements
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.scratchclub.app
@@ -21,3 +25,24 @@ targets:
         CODE_SIGN_STYLE: Automatic
         ENABLE_HARDENED_RUNTIME: YES
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+  ScratchClubIOS:
+    type: application
+    platform: iOS
+    sources:
+      - path: ScratchClub
+        excludes:
+          - Info.plist
+          - ScratchClub.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.scratchclub.ios
+        PRODUCT_NAME: ScratchClub
+        SWIFT_VERSION: "5.9"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_FILE: ScratchClub/ScratchClubIOS-Info.plist
+        CODE_SIGN_ENTITLEMENTS: ScratchClub/ScratchClubIOS.entitlements
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO

@@ -13,6 +13,8 @@ struct VolumeDetailView: View {
             .padding(24)
         }
         .navigationTitle("Season \(volume.season) · Volume \(volume.number)")
+        #if os(macOS)
         .navigationSubtitle(volume.displayName)
+        #endif
     }
 }
