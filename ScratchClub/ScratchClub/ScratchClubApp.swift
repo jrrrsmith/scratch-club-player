@@ -2,9 +2,23 @@ import SwiftUI
 
 @main
 struct ScratchClubApp: App {
+    #if os(iOS)
+    // Initialize @StateObject from AppEnvironment.shared so the CarPlay scene delegate
+    // and the SwiftUI tree share the exact same object instances.
+    @StateObject private var library: LibraryStore
+    @StateObject private var player: AudioPlayer
+    @StateObject private var metadata: MetadataStore
+
+    init() {
+        _library = StateObject(wrappedValue: AppEnvironment.shared.library)
+        _player = StateObject(wrappedValue: AppEnvironment.shared.player)
+        _metadata = StateObject(wrappedValue: AppEnvironment.shared.metadata)
+    }
+    #else
     @StateObject private var library = LibraryStore()
     @StateObject private var player = AudioPlayer()
     @StateObject private var metadata = MetadataStore()
+    #endif
 
     var body: some Scene {
         WindowGroup {
